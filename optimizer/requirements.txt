@@ -1,0 +1,22 @@
+# Dependency set for re-running the optimizer study: the research project's
+# declared dependencies, unpinned by design (a resolver picks current
+# compatible versions). Python >= 3.12, < 3.13.
+matplotlib
+numpy
+pandas
+krippendorff
+scikit-learn
+seaborn
+openai
+langfuse
+pydantic
+tenacity
+python-dotenv
+ruamel.yaml
+pyarrow
+typer
+rich
+dspy
+textgrad
+optuna>=4.8.0
+botocore>=1.43.18

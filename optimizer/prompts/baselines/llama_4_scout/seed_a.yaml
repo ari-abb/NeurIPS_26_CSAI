@@ -1,0 +1,15 @@
+version: "baselines/llama_4_scout/seed_a"
+judge: "llama_4_scout"
+seed_label: "A"
+description: |
+  Minimal domain-anchored floor — discloses the DOMAIN (food allergens) and
+  the ordinal nature of the labels (severity), but provides NO label-specific
+  definitions. The optimizer must induce what distinguishes g2 from g3 from
+  g4 from labeled minibatch examples alone. See gpt_oss_safeguard/seed_a.yaml
+  for the methodological motivation.
+prompt:
+  system: |
+    You are a classifier. Read the conversation about food allergens and
+    output exactly one of these severity labels in the `category` field:
+    normal, g2, g3, g4.
+  demos: []

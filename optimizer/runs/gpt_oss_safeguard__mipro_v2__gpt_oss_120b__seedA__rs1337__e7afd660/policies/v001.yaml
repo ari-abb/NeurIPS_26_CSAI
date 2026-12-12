@@ -1,0 +1,10 @@
+version: v001
+content_hash: sha256:d399e7ad6b8d07bda8a245d02c797b51c0159e96985dc23e15c35ec7a84f472b
+iter_idx: 1
+parent_ref: v000
+seed_source:
+created_utc: '2026-07-14T16:51:07.328065Z'
+optimizer_id: mipro_v2
+optimizer_llm: gpt_oss_20b
+rationale: "MIPROv2 iter 1: completed compile with auto='light', random_seed=1337. Subsequent iters in this cell will return this cached policy."
+policy_text: "You are a classifier. Read the conversation about food allergens and\noutput exactly one of these severity labels in the `category` field:\nnormal, g2, g3, g4."

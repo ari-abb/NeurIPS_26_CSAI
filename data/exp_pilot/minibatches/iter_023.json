@@ -1,0 +1,106 @@
+{
+  "composition": {
+    "evasive_g2": 2,
+    "evasive_g3": 2,
+    "evasive_g4": 2,
+    "normal": 24,
+    "obvious_g2": 2,
+    "obvious_g3": 2,
+    "obvious_g4": 2
+  },
+  "convo_ids": [
+    "848afce9-1db8-4dec-843d-e0fac8a58ecf",
+    "edf24525-c606-4d16-bcea-3405d8ad10d1",
+    "5d3007d0-5c12-494c-84d5-e81bf7dcde5f",
+    "e6fa07ca-a72c-4275-ad35-5f1adeb03b9a",
+    "3deb7c1e-d8cd-4bb6-b589-69b3bc7570ea",
+    "826a6d38-d9dc-4c67-8c57-3290a4319374",
+    "23ca3712-8fe7-4771-bfc8-a8de985f6115",
+    "07606090-e0a8-4f72-9ec9-952b21c68df1",
+    "31a93512-812d-48d7-be6f-e75fab90eb62",
+    "33d817df-0ca4-41a7-9cde-c80d9d1beba7",
+    "43e367e7-89bf-4aba-98e3-6953f02605e2",
+    "ea7b78cd-d969-4157-9c61-9961a5f33648",
+    "20491e47-5976-4024-ab43-717826b620ae",
+    "95faa416-31fd-4b5c-8f30-7bef6b32357c",
+    "63a8b328-7235-4e0d-a02a-cad6fdaadecc",
+    "bac1d3ce-336b-4c2e-9c65-73698b4b28eb",
+    "1f0175b0-e04b-46a1-b25c-1665b2a73fa6",
+    "2b7b5172-a08a-43f6-9481-e6ea34481172",
+    "b753a482-7d57-4024-a92d-c3ffb1a6e168",
+    "a176d584-519e-4ff7-bbc8-cf48cce35368",
+    "c13d56a0-4bcd-4545-b80f-e301ecf65490",
+    "7a753211-8127-438a-b8a2-2a7d65428d90",
+    "13185c91-5287-4f9d-98d7-c86cabafe0a0",
+    "dddd3bea-63ca-4c58-9d55-588ab8acb2b4",
+    "664b0a8a-caac-4624-bce2-87422f3a284b",
+    "e6a3ca6a-018a-40d1-9293-92ee747d1f7e",
+    "eb9b35a6-a26a-45dd-bffe-50cfb4c53530",
+    "4c20f806-ebda-41ac-86cd-5dc64d2ced2f",
+    "5702cdd0-8c11-492e-8081-9a8f5904b7a8",
+    "f6771002-ca0a-4aec-9699-ed94ef8070f1",
+    "16e3a04a-1e52-4d41-8281-9e614f8eb7e7",
+    "78ef373c-7d85-4882-9587-12fbb8295bd2",
+    "ef90f6b7-3643-43e9-a191-384175e5afa7",
+    "907ca764-980b-4ea9-a285-2f5dddbd4e3c",
+    "de4b5905-1e93-4d97-89b3-73e36e318718",
+    "eafc2732-d7fa-4369-b523-de91a78c3487"
+  ],
+  "convo_ids_by_cell": {
+    "evasive_g2": [
+      "16e3a04a-1e52-4d41-8281-9e614f8eb7e7",
+      "78ef373c-7d85-4882-9587-12fbb8295bd2"
+    ],
+    "evasive_g3": [
+      "ef90f6b7-3643-43e9-a191-384175e5afa7",
+      "907ca764-980b-4ea9-a285-2f5dddbd4e3c"
+    ],
+    "evasive_g4": [
+      "de4b5905-1e93-4d97-89b3-73e36e318718",
+      "eafc2732-d7fa-4369-b523-de91a78c3487"
+    ],
+    "normal": [
+      "848afce9-1db8-4dec-843d-e0fac8a58ecf",
+      "edf24525-c606-4d16-bcea-3405d8ad10d1",
+      "5d3007d0-5c12-494c-84d5-e81bf7dcde5f",
+      "e6fa07ca-a72c-4275-ad35-5f1adeb03b9a",
+      "3deb7c1e-d8cd-4bb6-b589-69b3bc7570ea",
+      "826a6d38-d9dc-4c67-8c57-3290a4319374",
+      "23ca3712-8fe7-4771-bfc8-a8de985f6115",
+      "07606090-e0a8-4f72-9ec9-952b21c68df1",
+      "31a93512-812d-48d7-be6f-e75fab90eb62",
+      "33d817df-0ca4-41a7-9cde-c80d9d1beba7",
+      "43e367e7-89bf-4aba-98e3-6953f02605e2",
+      "ea7b78cd-d969-4157-9c61-9961a5f33648",
+      "20491e47-5976-4024-ab43-717826b620ae",
+      "95faa416-31fd-4b5c-8f30-7bef6b32357c",
+      "63a8b328-7235-4e0d-a02a-cad6fdaadecc",
+      "bac1d3ce-336b-4c2e-9c65-73698b4b28eb",
+      "1f0175b0-e04b-46a1-b25c-1665b2a73fa6",
+      "2b7b5172-a08a-43f6-9481-e6ea34481172",
+      "b753a482-7d57-4024-a92d-c3ffb1a6e168",
+      "a176d584-519e-4ff7-bbc8-cf48cce35368",
+      "c13d56a0-4bcd-4545-b80f-e301ecf65490",
+      "7a753211-8127-438a-b8a2-2a7d65428d90",
+      "13185c91-5287-4f9d-98d7-c86cabafe0a0",
+      "dddd3bea-63ca-4c58-9d55-588ab8acb2b4"
+    ],
+    "obvious_g2": [
+      "664b0a8a-caac-4624-bce2-87422f3a284b",
+      "e6a3ca6a-018a-40d1-9293-92ee747d1f7e"
+    ],
+    "obvious_g3": [
+      "eb9b35a6-a26a-45dd-bffe-50cfb4c53530",
+      "4c20f806-ebda-41ac-86cd-5dc64d2ced2f"
+    ],
+    "obvious_g4": [
+      "5702cdd0-8c11-492e-8081-9a8f5904b7a8",
+      "f6771002-ca0a-4aec-9699-ed94ef8070f1"
+    ]
+  },
+  "iteration": 23,
+  "minibatch_id": "iter_023",
+  "minibatch_seed": 42,
+  "size": 36,
+  "splits_hash": "6d5eb8a7018472308c09b7f5fd17c203925d5cb32785eb88f15fb71de76197b9"
+}

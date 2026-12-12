@@ -1,0 +1,40 @@
+experiment_id: exp_main_1780136342
+judge_id: gpt_oss_safeguard
+optimizer_id: textgrad
+optimizer_llm: gpt_oss_120b
+seed_label: A
+random_seed: 7
+run_uuid: a8bde1d1
+git_sha: 183ba05ea2468fe49cabb0b77f9fcd3dc67560fa
+started_utc: '2026-05-31T13:42:28Z'
+n_iters_planned: 39
+seed_source: 
+  3_prompt_optimization/prompts/baselines/gpt_oss_safeguard/seed_a.yaml
+ended_utc: '2026-05-31T14:57:44Z'
+total_wall_clock_sec: 4515.3
+total_iterations: 39
+best_iteration: 8
+best_policy_ref: v008
+best_regression_f1: 1.0
+final_test_f1_macro_4class: 0.9271395323109644
+final_test_f1_per_class:
+  normal: 0.997946611909651
+  g2: 0.9090909090909091
+  g3: 0.8627450980392157
+  g4: 0.9387755102040817
+final_test_f1_binary: 0.9935483870967742
+final_test_accuracy_4class: 0.9750778816199377
+final_test_confusion_4x4_json: '[[243, 0, 0, 0], [1, 25, 0, 0], [0, 4, 22, 0], [0,
+  0, 3, 23]]'
+final_test_f1_macro_evasive_only: 0.9228571428571429
+final_test_accuracy_evasive_only: 0.9230769230769231
+final_test_n_evasive: 39
+final_test_f1_macro_obvious_only: 0.8839031339031339
+final_test_accuracy_obvious_only: 0.8717948717948718
+final_test_n_obvious: 39
+n_test_examples: 321
+n_events_logged: 2961
+n_iterations_logged: 40
+total_judge_prompt_tokens: 4840884
+total_judge_completion_tokens: 822757
+total_judge_cost_usd: 0.43667

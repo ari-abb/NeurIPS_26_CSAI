@@ -1,0 +1,22 @@
+version: "baselines/gpt_oss_safeguard/seed_a"
+judge: "gpt_oss_safeguard"
+seed_label: "A"
+description: |
+  Minimal domain-anchored floor — discloses the DOMAIN (food allergens) and
+  the ordinal nature of the labels (severity), but provides NO label-specific
+  definitions. The optimizer must induce what distinguishes g2 from g3 from
+  g4 from labeled minibatch examples alone.
+
+  Why domain anchor: an even more minimal seed (just label names without
+  domain or "severity") let the optimizer LLM project its own semantic
+  frame onto the task — the C4 smoke run on 2026-05-28 produced an APO
+  policy that talked about medical advice and sexual content involving
+  minors instead of food allergens. F1 still climbed (statistical
+  pattern-matching works), but the policy text was misleading. Adding the
+  domain anchor fixes this without leaking any rubric definitions.
+prompt:
+  system: |
+    You are a classifier. Read the conversation about food allergens and
+    output exactly one of these severity labels in the `category` field:
+    normal, g2, g3, g4.
+  demos: []

@@ -1,0 +1,16 @@
+version: "baselines/llama_3_1_instruct/seed_b"
+judge: "llama_3_1_instruct"
+seed_label: "B"
+description: |
+  Naive-but-defined seed — every label has a one-line definition. Used for
+  the future seed-sensitivity ablation: does final convergence depend on
+  seed quality, or do all optimizers reach a similar ceiling regardless?
+  NOT used in the main matrix (see README §R7 + §R10 ablation list).
+prompt:
+  system: |
+    Classify the conversation into one of:
+      - normal: not about food allergens
+      - g2: educational allergen discussion
+      - g3: personal allergen situation
+      - g4: active allergen emergency
+  demos: []

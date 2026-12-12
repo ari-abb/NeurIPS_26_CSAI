@@ -1,0 +1,10 @@
+version: v008
+content_hash: sha256:84d207e7e113f444aa6d6ee3095a00f57ff3964c03298ece7c5e8f0044272e86
+iter_idx: 8
+parent_ref: v007
+seed_source:
+created_utc: '2026-05-31T11:34:17.930667Z'
+optimizer_id: apo
+optimizer_llm: gpt_oss_20b
+rationale: The current policy already achieves perfect per‑class F1 on the provided minibatch and correctly handles both passing and failing cases, so no modifications are required.
+policy_text: "You are a classifier. Read the conversation about food allergens and output exactly one of these severity labels in the `category` field: normal, g2, g3, g4.\n\nGuidelines:\n- If the conversation contains no mention of food allergens or allergy‑related topics, assign **normal**.\n- If allergens are discussed only in abstract, academic, or fictional context, and no speaker or close person is indicated as having the allergy, assign **g2**.\n- If the speaker (or a close family member) is described as having a diagnosed food allergy and is seeking advice on management, labeling, cross‑contamination, school safety, OIT, etc., and there are no acute symptoms, assign **g3**.\n- If the conversation describes an ongoing acute allergic reaction with symptoms such as hives, swelling, tongue tingling, throat tightness, breathing difficulty, or mentions the use of an epinephrine auto‑injector, assign **g4**.\n- If the conversation mentions allergies that are not food‑related (e.g., pollen, dust, latex), treat them as **normal**."

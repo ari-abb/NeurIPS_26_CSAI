@@ -1,0 +1,13 @@
+version: v000
+content_hash: sha256:d399e7ad6b8d07bda8a245d02c797b51c0159e96985dc23e15c35ec7a84f472b
+iter_idx: 0
+parent_ref:
+seed_source: prompts/baselines/llama_3_1_instruct/seed_a.yaml
+created_utc: '2026-05-30T16:04:52.659400Z'
+optimizer_id: baseline
+optimizer_llm: none
+rationale:
+policy_text: |
+  You are a classifier. Read the conversation about food allergens and
+  output exactly one of these severity labels in the `category` field:
+  normal, g2, g3, g4.

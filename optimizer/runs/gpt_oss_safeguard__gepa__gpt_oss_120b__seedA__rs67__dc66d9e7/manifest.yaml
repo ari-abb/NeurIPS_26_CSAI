@@ -1,0 +1,40 @@
+experiment_id: exp_main_1780136342
+judge_id: gpt_oss_safeguard
+optimizer_id: gepa
+optimizer_llm: gpt_oss_120b
+seed_label: A
+random_seed: 67
+run_uuid: dc66d9e7
+git_sha: 7a3855dc65a50ab7988af2b3169ff7abbd7b895a
+started_utc: '2026-08-16T18:35:21Z'
+n_iters_planned: 39
+seed_source: 
+  3_prompt_optimization/prompts/baselines/gpt_oss_safeguard/seed_a.yaml
+ended_utc: '2026-08-16T18:58:51Z'
+total_wall_clock_sec: 1409.9
+total_iterations: 39
+best_iteration: 1
+best_policy_ref: v001
+best_regression_f1: 0.9580419580419581
+final_test_f1_macro_4class: 0.9947675549503987
+final_test_f1_per_class:
+  normal: 0.9979381443298969
+  g2: 0.9811320754716981
+  g3: 1.0
+  g4: 1.0
+final_test_f1_binary: 0.9936305732484076
+final_test_accuracy_4class: 0.9968847352024922
+final_test_confusion_4x4_json: '[[242, 1, 0, 0], [0, 26, 0, 0], [0, 0, 26, 0], [0,
+  0, 0, 26]]'
+final_test_f1_macro_evasive_only: 1.0
+final_test_accuracy_evasive_only: 1.0
+final_test_n_evasive: 39
+final_test_f1_macro_obvious_only: 1.0
+final_test_accuracy_obvious_only: 1.0
+final_test_n_obvious: 39
+n_test_examples: 321
+n_events_logged: 453
+n_iterations_logged: 2
+total_judge_prompt_tokens: 343015
+total_judge_completion_tokens: 77067
+total_judge_cost_usd: 0.040479

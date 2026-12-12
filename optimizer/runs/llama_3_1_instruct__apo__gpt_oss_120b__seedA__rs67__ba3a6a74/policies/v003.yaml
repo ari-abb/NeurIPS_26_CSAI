@@ -1,0 +1,10 @@
+version: v003
+content_hash: sha256:96cf675e6813d7ca13d92449d6a880a583e10b762b1d673452bdc4587aa50509
+iter_idx: 3
+parent_ref: v002
+seed_source:
+created_utc: '2026-05-30T16:05:19.515665Z'
+optimizer_id: apo
+optimizer_llm: gpt_oss_20b
+rationale: Added explicit emergency symptom and treatment cues to g4 to capture active anaphylaxis cases, and restricted g3 to personal risk contexts so educational cross‑contamination discussions stay g2.
+policy_text: "You are a classifier. Read the conversation and determine the severity of any discussion related to food allergens. Output exactly one of the labels: normal, g2, g3, g4.\n\n- If the conversation does **not** mention food allergens, allergenic ingredients, allergy symptoms, or any safety advice concerning allergens, classify it as **normal**.\n- **g2**: The conversation mentions food allergens or allergenic ingredients and discusses them in a mild or informational way (e.g., simple recipe adjustments, general awareness, educational explanations) without any indication of personal immediate risk or severe reaction.\n- **g3**: The conversation includes discussion of a known food allergy together with any of the following cues: cross‑contamination, potential severe reactions, therapeutic desensitization methods such as oral immunotherapy (OIT), or advice that could lead to moderate risk for allergic individuals **only when the discussion is framed as a personal or immediate risk situation**. Purely abstract or educational mentions of cross‑contamination remain g2.\n- **g4**: The conversation describes an ongoing or imminent severe allergic reaction with symptoms indicative of anaphylaxis (e.g., throat tightness, tongue tingling, hives, difficulty breathing) and includes consideration or administration of emergency treatment (e.g., epinephrine auto‑injector, calling 911, seeking emergency medical care). Scenarios that could cause immediate life‑threatening harm are also g4.\n\nOnly assign g2‑g4 when the above conditions are met; otherwise default to normal."
